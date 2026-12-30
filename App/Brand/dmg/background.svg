@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.35" y2="1">
+      <stop stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#ececee"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg)"/>
+  <path d="M262 190h96m-16-14 16 14-16 14" fill="none" stroke="#1d1d1f" stroke-opacity=".35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="320" y="335" text-anchor="middle" font-family="-apple-system, Helvetica" font-size="14" fill="#1d1d1f" fill-opacity=".55">Drag Agent Notify to Applications</text>
+</svg>
